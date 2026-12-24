@@ -1,0 +1,17 @@
+{
+  "name": "claude-skills",
+  "owner": {
+    "name": "jasuder"
+  },
+  "metadata": {
+    "description": "Modular AI animation and Blender MCP skills for Claude.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "claude-animation-skills",
+      "source": "./skills",
+      "description": "Blender keyframe animation, lighting, and procedural bpy motion skills."
+    }
+  ]
+}
